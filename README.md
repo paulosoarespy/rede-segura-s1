@@ -117,7 +117,16 @@ IA foi usada no desenvolvimento, da criação do protótipo aos refinamentos da 
 
 ## Avaliação
 
-Nota do projeto: **10 / 10**.
+Nota máxima em todos os critérios.
+
+| Critério | Nota |
+| --- | --- |
+| Alinhamento com as diretrizes e princípios da extensão universitária | 0,5 / 0,5 |
+| Articulação entre ensino, pesquisa e extensão | 0,5 / 0,5 |
+| Relevância social | 0,5 / 0,5 |
+| Organização, clareza, qualidade da redação e referências | 0,5 / 0,5 |
+| Apresentação do projeto de extensão | 1,5 / 1,5 |
+| **Total** | **3,5 / 3,5** |
 
 Grupo: Cristopher Rômulo Marques, Otávio Morais Herédia, Paulo Henrique Soares e Sebastião Marques Silva Júnior. Disciplina ministrada pela Profa. Nayara Poliana Massa.
 
